@@ -29,6 +29,4 @@ The first matches detected citations against a user-supplied reading register; i
 
 `python3 tools/inspect_plugin.py` creates three local pages in `inspection/` from the installed manifest and skills without case data. Open `inspection/overview.html` in a browser. The pages do not validate model behavior.
 
-## More tools
-
-[Centro Command on Gumroad](https://centrofounder.gumroad.com)
+More tools: https://centrofounder.gumroad.com
