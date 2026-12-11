@@ -1,0 +1,9 @@
+{
+  "name": "assistente-legale-italia",
+  "version": "1.0.0",
+  "description": "Italian legal and public-administration research workflows with source and evidence checks.",
+  "license": "MIT",
+  "author": {
+    "name": "Contributors"
+  }
+}
